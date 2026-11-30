@@ -29,10 +29,10 @@ Preencha, some e descubra quem venceu, sem lápis e sem conta de cabeça.
 |---|---|
 | 🧮 **Soma em tempo real** | O total de cada jogador atualiza a cada número digitado. |
 | 🪙 **Moedas e itens separados** | Digite moedas e itens (tinturas, cartas de escama, cristais) e ele calcula `1 por moeda + ⌊itens ÷ 4⌋`. |
-| 👑 **Vencedor automático** | A coluna com mais pontos ganha destaque. Em caso de empate, vence quem tem **mais dragões no tabuleiro**. |
+| 👑 **Vencedor automático** | A coluna com mais pontos ganha destaque. Em caso de empate, vence quem tem **mais Dragões no Tabuleiro Individual**. |
 | 👥 **1 a 5 jogadores** | Mostre só as colunas que a partida precisa. |
 | 💾 **Salva sozinho** | Tudo fica guardado no navegador. Fechou a aba sem querer? Os pontos continuam lá. |
-| 🌐 **Português e inglês** | Um toque alterna o idioma. Em inglês, os textos são os mesmos do bloquinho original. |
+| 🌐 **Português e inglês** | Um toque alterna o idioma. Os textos seguem o bloco oficial de cada idioma. |
 | 📱 **Feito para o celular** | Teclado numérico, coluna de categorias fixa ao rolar e **Enter** pula para a próxima linha do mesmo jogador. |
 
 ## Categorias de pontuação
@@ -41,16 +41,16 @@ A página segue a ordem da ficha impressa:
 
 | | Categoria | Como conta |
 |:-:|---|---|
-| 🏛️ | Marcadores na Guilda dos Dragões | pontos da trilha |
+| 🏛️ | Marcadores na Guilda do Dragão | pontos da trilha |
 | <img src="assets/icon.png" width="20"> | Impressos nos dragões | valor de cada carta |
-| <img src="assets/icon.png" width="20"> | Habilidades de fim de jogo | soma das habilidades com bandeira |
+| <img src="assets/icon.png" width="20"> | Habilidades de fim de partida | soma das habilidades com bandeira |
 | 🥚 | Ovos | 1 por ovo\* |
-| 🍖 | Recursos guardados | 1 por recurso\* |
-| 🃏 | Cartas enfiadas | 1 por carta\* |
-| 🎯 | Objetivos públicos | empates são amigáveis (manual p.15) |
-| 🪙 | Moedas e itens restantes | 1 por moeda + 1 a cada 4 itens, arredondado para baixo |
+| 🍖 | Recursos estocados | 1 por recurso\* |
+| 🃏 | Cartas inseridas | 1 por carta\* |
+| 🎯 | Objetivos públicos | empates amigáveis (p. 15 do manual) |
+| 🪙 | Moedas & itens restantes | 1 por moeda + 1 a cada 4 itens, arredondado para baixo |
 
-<sub>\* salvo indicação em contrário na carta.</sub>
+<sub>\* exceto se for indicado o contrário na carta.</sub>
 
 ## Capturas de tela
 
