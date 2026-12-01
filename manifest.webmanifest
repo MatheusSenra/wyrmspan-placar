@@ -1,0 +1,19 @@
+{
+  "name": "Placar Wyrmspan",
+  "short_name": "Wyrmspan",
+  "description": "Ficha de pontuação de Wyrmspan com soma automática dos pontos e desempate.",
+  "lang": "pt-BR",
+  "id": "./",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#e9ecea",
+  "theme_color": "#528790",
+  "categories": ["games", "utilities"],
+  "icons": [
+    { "src": "assets/icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "assets/icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "assets/icons/icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}

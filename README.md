@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/icon.png" width="72" alt="">
+<img src="assets/icons/icon-192.png" width="88" alt="">
 
 # Placar Wyrmspan
 
